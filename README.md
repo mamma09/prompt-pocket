@@ -10,7 +10,7 @@
 
 ## 태그 검색 데이터베이스
 
-[통합 데이터베이스 받기 · PromptPocket-full.ppd (PikPak, 8.7 GB)](https://mypikpak.com/s/VP7RT6CdtYrV52EJMNkYaBtgo2)
+[통합 데이터베이스 받기 · PromptPocket-full.ppd (MEGA)](https://mega.nz/file/lV5TnLaL#lETh6Jxgul8tb881XkXD1QfRfDbRr_U3xHRGCOFyAGE)
 
 파일을 다운로드한 뒤 앱의 **메뉴 → 연결 · 계정과 사용량 → 태그·검색 데이터베이스 → 전체 통합본 연결 (.ppd)**에서 선택하세요.
 
